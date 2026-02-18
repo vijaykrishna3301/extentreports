@@ -1,0 +1,40 @@
+2026-17-17 21:17:16.303 [TestNG-test-MethodParallelTests-3] INFO  FrameworkLogger - BeforeMethod executed for: invalidLogin2
+2026-17-17 21:17:16.303 [TestNG-test-MethodParallelTests-2] INFO  FrameworkLogger - BeforeMethod executed for: invalidLogin1
+2026-17-17 21:17:16.303 [TestNG-test-MethodParallelTests-1] INFO  FrameworkLogger - BeforeMethod executed for: invalidLogin
+2026-17-17 21:17:16.307 [TestNG-test-MethodParallelTests-1] INFO  FrameworkLogger - Invalid login test running
+2026-17-17 21:17:16.307 [TestNG-test-MethodParallelTests-3] INFO  FrameworkLogger - Invalid login2 test running
+2026-17-17 21:17:16.307 [TestNG-test-MethodParallelTests-2] INFO  FrameworkLogger - Invalid login1 test running
+2026-17-17 21:17:16.311 [TestNG-test-MethodParallelTests-2] INFO  FrameworkLogger - [PASS] Test Passed
+2026-17-17 21:17:16.311 [TestNG-test-MethodParallelTests-1] INFO  FrameworkLogger - [PASS] Test Passed
+2026-17-17 21:17:16.311 [TestNG-test-MethodParallelTests-3] INFO  FrameworkLogger - [PASS] Test Passed
+2026-17-17 21:17:16.311 [TestNG-test-MethodParallelTests-2] INFO  FrameworkLogger - AfterMethod executed
+2026-17-17 21:17:16.311 [TestNG-test-MethodParallelTests-3] INFO  FrameworkLogger - AfterMethod executed
+2026-17-17 21:17:16.311 [TestNG-test-MethodParallelTests-1] INFO  FrameworkLogger - AfterMethod executed
+2026-17-17 21:17:16.314 [TestNG-test-MethodParallelTests-1] INFO  FrameworkLogger - BeforeMethod executed for: invalidLogin3
+2026-17-17 21:17:16.314 [TestNG-test-MethodParallelTests-3] INFO  FrameworkLogger - BeforeMethod executed for: validLogin
+2026-17-17 21:17:16.315 [TestNG-test-MethodParallelTests-2] INFO  FrameworkLogger - BeforeMethod2 executed for: invalidLogin
+2026-17-17 21:17:16.316 [TestNG-test-MethodParallelTests-3] INFO  FrameworkLogger - Valid login test running
+2026-17-17 21:17:16.316 [TestNG-test-MethodParallelTests-1] INFO  FrameworkLogger - Invalid login3 test running
+2026-17-17 21:17:16.316 [TestNG-test-MethodParallelTests-3] INFO  FrameworkLogger - [PASS] Test Passed
+2026-17-17 21:17:16.316 [TestNG-test-MethodParallelTests-1] INFO  FrameworkLogger - [PASS] Test Passed
+2026-17-17 21:17:16.316 [TestNG-test-MethodParallelTests-2] INFO  FrameworkLogger - Invalid login test running
+2026-17-17 21:17:16.317 [TestNG-test-MethodParallelTests-2] INFO  FrameworkLogger - [PASS] Test Passed
+2026-17-17 21:17:16.317 [TestNG-test-MethodParallelTests-1] INFO  FrameworkLogger - AfterMethod executed
+2026-17-17 21:17:16.317 [TestNG-test-MethodParallelTests-3] INFO  FrameworkLogger - AfterMethod executed
+2026-17-17 21:17:16.318 [TestNG-test-MethodParallelTests-2] INFO  FrameworkLogger - AfterMethod2 executed
+2026-17-17 21:17:16.319 [TestNG-test-MethodParallelTests-1] INFO  FrameworkLogger - BeforeMethod2 executed for: invalidLogin1
+2026-17-17 21:17:16.319 [TestNG-test-MethodParallelTests-2] INFO  FrameworkLogger - BeforeMethod2 executed for: invalidLogin2
+2026-17-17 21:17:16.320 [TestNG-test-MethodParallelTests-1] INFO  FrameworkLogger - Invalid login1 test running
+2026-17-17 21:17:16.320 [TestNG-test-MethodParallelTests-2] INFO  FrameworkLogger - Invalid login2 test running
+2026-17-17 21:17:16.320 [TestNG-test-MethodParallelTests-3] INFO  FrameworkLogger - BeforeMethod2 executed for: invalidLogin3
+2026-17-17 21:17:16.320 [TestNG-test-MethodParallelTests-1] INFO  FrameworkLogger - [PASS] Test Passed
+2026-17-17 21:17:16.320 [TestNG-test-MethodParallelTests-2] INFO  FrameworkLogger - [PASS] Test Passed
+2026-17-17 21:17:16.320 [TestNG-test-MethodParallelTests-3] INFO  FrameworkLogger - Invalid login3 test running
+2026-17-17 21:17:16.322 [TestNG-test-MethodParallelTests-1] INFO  FrameworkLogger - AfterMethod2 executed
+2026-17-17 21:17:16.322 [TestNG-test-MethodParallelTests-3] INFO  FrameworkLogger - [PASS] Test Passed
+2026-17-17 21:17:16.322 [TestNG-test-MethodParallelTests-2] INFO  FrameworkLogger - AfterMethod2 executed
+2026-17-17 21:17:16.323 [TestNG-test-MethodParallelTests-3] INFO  FrameworkLogger - AfterMethod2 executed
+2026-17-17 21:17:16.324 [TestNG-test-MethodParallelTests-2] INFO  FrameworkLogger - BeforeMethod2 executed for: validLogin
+2026-17-17 21:17:16.324 [TestNG-test-MethodParallelTests-2] INFO  FrameworkLogger - Valid login test running
+2026-17-17 21:17:16.325 [TestNG-test-MethodParallelTests-2] INFO  FrameworkLogger - [PASS] Test Passed
+2026-17-17 21:17:16.325 [TestNG-test-MethodParallelTests-2] INFO  FrameworkLogger - AfterMethod2 executed
